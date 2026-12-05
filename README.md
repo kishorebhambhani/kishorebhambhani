@@ -1,16 +1,23 @@
-## Hi there 👋
+Hi, I'm Kishore Bhambhani 👋
 
-<!--
-**kishorebhambhani/kishorebhambhani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Platform Engineer and Cloud Architect with 22+ years of experience building secure, scalable engineering platforms.
 
-Here are some ideas to get you started:
+**Areas of Interest**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Platform Engineering & Internal Developer Platforms
+- Azure Architecture & Landing Zones
+- DevSecOps & Secure Software Delivery
+- GitHub Actions & GitHub Advanced Security
+- Terraform, Azure Policy & RBAC
+- AKS & Containers
+- Microsoft 365 Copilot & GitHub Copilot
+- MCP & Custom AI Agents
+
+**Current Focus**
+- Exploring how AI can be integrated into developer platforms to improve productivity, governance and knowledge discovery.
+- Building IDP (Backstage)
+
+**Featured Projects**
+- learn-docker-with-node
+- Azure & DevSecOps experiments
+🔗 LinkedIn: linkedin.com/in/kishorebhambhani
